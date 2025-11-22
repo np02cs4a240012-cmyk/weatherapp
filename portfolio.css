@@ -1,0 +1,338 @@
+/* Global styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #53354a);
+    color: #fff;
+    line-height: 1.7;
+    transition: background 0.4s, color 0.4s;
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+    background: #f2f2f2;
+    color: #111;
+}
+
+body.dark section {
+    background: rgba(0,0,0,0.1);
+    color: #111;
+}
+
+body.dark footer {
+    color: #111;
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #ff99ff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+#themeToggle:hover {
+    transform: scale(1.1);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.35);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+header h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
+
+nav a {
+    margin: 0 15px;
+    font-size: 1.1rem;
+    color: #f4bbff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe6ff;
+    text-shadow: 0 0 10px #fff;
+}
+
+/* Section container */
+section {
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* Beautiful headings */
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #ffccff;
+    text-shadow: 0 0 12px rgba(255, 200, 255, 0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding-bottom: 10px;
+}
+
+/* Skills Section */
+.skills-list {
+    list-style: none;
+    padding: 0;
+    font-size: 1.1rem;
+}
+
+.skills-list li {
+    padding: 12px;
+    margin: 10px 0;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 0 8px rgba(255,255,255,0.15);
+}
+
+/* Skill Bar */
+.progress {
+    width: 100%;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+    margin-top: 8px;
+}
+
+.bar {
+    width: 0;
+    height: 12px;
+    background: #ff80ff;
+    transition: width 1.5s ease-in-out;
+}
+
+/* Qualification Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.25);
+    color: #ffeaff;
+    font-weight: 600;
+}
+
+td {
+    background: rgba(255, 255, 255, 0.10);
+    color: #fff;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Hobbies */
+.hobby-list li {
+    margin: 15px 0;
+    background: rgba(255,255,255,0.08);
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(255,255,255,0.15);
+}
+
+/* Contact icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.icon {
+    font-size: 2.8rem;
+    padding: 18px;
+    border-radius: 15px;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.insta {
+    background: radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5);
+    color: #fff;
+}
+
+.gmail {
+    background: #ea4335;
+    color: #fff;
+}
+
+.icon:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(255,255,255,0.9);
+}
+
+/* Contact form */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #ff99ff;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #000;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #ffc0ff;
+}
+
+/* ---------- PROJECT CARDS ---------- */
+.project-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.project-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.1);
+    background: rgba(255,255,255,0.25);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* -------- MEDIA SECTION STYLES (append) -------- */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    align-items: start;
+    margin-top: 10px;
+}
+
+.media-item {
+    padding: 16px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    text-align: center;
+}
+
+.media-item h3 {
+    margin: 0 0 10px 0;
+    color: #ffd7ff;
+}
+
+.media-controls {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.media-controls button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #ff99ff;
+    color: #000;
+}
+
+.media-controls button:hover {
+    background: #ffc0ff;
+}
+
+.small {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    margin-top: 8px;
+    color: #fff;
+}
+
+/* Dark mode adjustments */
+body.dark .media-item {
+    background: rgba(0,0,0,0.06);
+}
+
+body.dark .media-item h3 {
+    color: #7a2a7a;
+}
+.project-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.project-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    width: 180px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.1);
+    background: rgba(255,255,255,0.25);
+}
+
